@@ -1,0 +1,9 @@
+[
+  { "action": { "type": "reset" }, "expect": { "rotation": 0, "light": 0, "dayShadow": 0, "nightShadow": 0, "aligned": false, "revealed": false } },
+  { "action": { "type": "rotate", "value": 5 }, "expect": { "dayShadow": 5, "nightShadow": 2, "aligned": false } },
+  { "action": { "type": "shutter" }, "expect": { "revealed": false } },
+  { "action": { "type": "light", "value": 2 }, "expect": { "dayShadow": 7, "nightShadow": 0, "aligned": false } },
+  { "action": { "type": "rotate", "value": 3 }, "expect": { "dayShadow": 5, "nightShadow": 4, "aligned": true, "revealed": false } },
+  { "action": { "type": "shutter" }, "expect": { "aligned": true, "revealed": true } },
+  { "action": { "type": "reset" }, "expect": { "rotation": 0, "light": 0, "dayShadow": 0, "nightShadow": 0, "aligned": false, "revealed": false } }
+]
